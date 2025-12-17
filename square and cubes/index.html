@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numbers, Squares & Cubes Table</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f3f7;
+            padding: 20px;
+        }
+
+        table {
+            width: 50%;
+            margin: auto;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background: #0b3b66;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #eef2f7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2 style="text-align:center;">Numbers 1 to 20 with Squares and Cubes</h2>
+
+    <table>
+        <tr>
+            <th>Number</th>
+            <th>Square</th>
+            <th>Cube</th>
+        </tr>
+
+        <tbody id="tableData"></tbody>
+    </table>
+
+    <script>
+        for (let i = 1; i <= 20; i++) {
+            document.getElementById("tableData").innerHTML += `
+            <tr>
+                <td>${i}</td>
+                <td>${i * i}</td>
+                <td>${i * i * i}</td>
+            </tr>`;
+        }
+    </script>
+
+</body>
+
+</html>
